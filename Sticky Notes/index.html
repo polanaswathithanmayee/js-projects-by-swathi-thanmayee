@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sticky Notes</title>
+
+    <!-- DM Serif font from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="heading">Sticky Notes</h1>
+
+      <div class="input-section">
+        <textarea
+          id="note-input"
+          class="note-input"
+          placeholder="Type a new note..."
+        ></textarea>
+        <button id="add-button" class="add-button">+</button>
+      </div>
+
+      <!-- Your JS will add notes inside this container -->
+      <div id="notes-container" class="notes-container">
+        <!--
+          Structure of ONE note, for your JS to create.
+          Uncomment to preview the styling:
+
+          <div class="note">
+            <button class="delete-button">X</button>
+            <p class="note-text">Your note text here</p>
+          </div>
+        -->
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

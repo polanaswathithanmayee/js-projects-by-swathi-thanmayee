@@ -1,0 +1,135 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 40px 16px;
+  font-family: Arial, sans-serif;
+  color: #333;
+  background-color: #ffffff;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 32px;
+  background-color: #f1f1f1;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.heading {
+  margin: 0 0 24px;
+  font-family: "DM Serif Display", "DM Serif", cursive;
+  font-weight: 400;
+  font-size: 48px;
+  color: #333;
+}
+
+.input-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.note-input {
+  width: 100%;
+  max-width: 500px;
+  height: 150px;
+  padding: 14px;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  color: #333;
+  background-color: #fefec0;
+  border: none;
+  border-radius: 4px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  resize: none;
+}
+
+.note-input:focus {
+  outline: 2px solid #333;
+}
+
+.add-button {
+  width: 56px;
+  height: 56px;
+  font-size: 32px;
+  line-height: 1;
+  color: #333;
+  background-color: #11ff00;
+  border: none;
+  border-radius: 50%;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.add-button:hover {
+  transform: scale(1.15);
+}
+
+.notes-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.note {
+  position: relative;
+  width: 220px;
+  min-height: 180px;
+  padding: 36px 16px 16px;
+  text-align: left;
+  background-color: #d1e1ff;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+  border-radius: 2px;
+}
+
+.note-text {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #333;
+  word-wrap: break-word;
+  overflow-wrap: anywhere;
+}
+
+.delete-button {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  font-size: 13px;
+  font-weight: bold;
+  line-height: 1;
+  color: #ffffff;
+  background-color: #e54b3a;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.delete-button:hover {
+  filter: brightness(0.9);
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 20px 12px;
+  }
+
+  .heading {
+    font-size: 36px;
+  }
+
+  .note {
+    width: 100%;
+  }
+}
