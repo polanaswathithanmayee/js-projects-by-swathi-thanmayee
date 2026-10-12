@@ -79,18 +79,12 @@ function checkGuess() {
                 cells[cell_idx].textContent = guess[i];
                 if(guess[i]===correctWord[i]){
                     cells[cell_idx].classList.add("correct");
-                    // cells[cell_idx].style.backgroundColor = "green";
-                    // cells[cell_idx].style.color = "white";
                 }
                 else if(correctWord.includes(guess[i])){
                     cells[cell_idx].classList.add("present");
-                    // cells[cell_idx].style.backgroundColor = "yellow";
-                    // cells[cell_idx].style.color = "black";
                 }
                 else{
                     cells[cell_idx].classList.add("absent");
-                    // cells[cell_idx].style.backgroundColor = "gray";
-                    // cells[cell_idx].style.color = "white";
                     if(count===6){
                         msg.textContent=`Game over, the word was "${correctWord}"`;
                         submitBtn.removeEventListener('click',checkGuess);
