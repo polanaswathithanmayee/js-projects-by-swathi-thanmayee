@@ -1,0 +1,79 @@
+*{
+    padding : 0px;
+    font-family: 'Lato', sans-serif;
+    text-align: center;
+    background-color : #f4f4f4;
+}
+body{
+    background-color : #f4f4f4;
+    display : flex;
+    flex-direction : column;
+    align-items : center;
+    text-align : center;
+    justify-content : center;
+}
+#container{
+    padding : 5vmin;
+    border-radius : 10px;
+    height :auto;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    background-color : #F8D800;
+    margin-top : 12vmin;
+    display : flex;
+    flex-direction : column;
+    align-items : center;
+    gap : 5vmin;
+}
+label{
+    background-color : #F8D800;
+    font-weight : bold;
+    line-height : 3vmin;
+}
+#input{
+    display : flex;
+    gap : 5vmin;
+    height : 3vmin;
+    background-color : #F8D800;
+    margin-bottom : 3vmin;
+}
+#input:click{
+    border-color : #555;
+}
+#amount{
+    height : 3vmin;
+    border-radius : 5px;
+}
+#selectors{
+    display : flex;
+    gap : 5vmin;
+    background-color : #F8D800;
+}
+#from-country, #to-country{
+    height : 5vmin;
+    border-radius : 5px;
+}
+#convert-btn{
+    background-color : #007bff;
+    color : white;
+    box-shadow: inset;
+    height : 5vmin;
+    border-radius : 5px;
+    width : 20vmin;
+}
+span{
+    line-height : 5vmin;
+    background-color : #F8D800;
+    font-weight : bold;
+}
+#result{
+    background-color : #F8D800;
+    font-weight : bold;
+    line-height : 5vmin;
+}
+#error{
+    background-color : #F8D800;
+    font-weight : bold;
+    line-height : 5vmin;
+    display : hidden;
+    color : red;
+}
