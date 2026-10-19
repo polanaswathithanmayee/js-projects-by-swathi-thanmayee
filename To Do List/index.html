@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="todo-container">
+
+    <header class="header">
+      <h1 class="header-title">To-Do List</h1>
+      <input type="text" id="search-input" class="search-input" placeholder="Search tasks...">
+    </header>
+
+    <div id="message" class="message hidden">
+      <span id="message-text">Please fill in all fields</span>
+      <button type="button" id="message-close" class="message-close" aria-label="Close message">&times;</button>
+    </div>
+
+    <form id="task-form" class="task-form">
+      <input type="text" id="task-input" class="task-input" placeholder="Add your to-do task...">
+      <input type="date" id="task-date" class="date-input">
+      <input type="time" id="task-time" class="time-input">
+      <button type="submit" id="add-task-btn" class="add-task-btn">Add Task</button>
+    </form>
+
+    <main id="task-list" class="task-list">
+
+      <section class="task-section"></section>
+
+      <div id="empty-state" class="empty-state hidden">No tasks found. Add a task to get started!</div>
+
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

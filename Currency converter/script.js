@@ -56,6 +56,7 @@ let convert = async(amount , from , to) => {
     try{
         let response = await fetch(`https://v6.exchangerate-api.com/v6/10cbc2bf20f10bbe4a9f2288/pair/${from}/${to}/${amount}`);
         let data = await response.json();
+        //data -> object
         if(data.result !== "success"){
             result.textContent=`API error: ,${data["error-type"]}`;
         }
